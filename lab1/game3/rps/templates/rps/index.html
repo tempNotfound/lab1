@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Rock Paper Scissors</title>
+</head>
+<body>
+    <h1>Rock Paper Scissors</h1>
+    {% if user_choice and computer_choice %}
+        <p>You chose: <strong>{{ user_choice }}</strong></p>
+        <p>Computer chose: <strong>{{ computer_choice }}</strong></p>
+        <p><strong>{{ result }}</strong></p>
+    {% endif %}
+    <form method="post">
+        {% csrf_token %}
+        <button type="submit" name="choice" value="rock">Rock</button>
+        <button type="submit" name="choice" value="paper">Paper</button>
+        <button type="submit" name="choice" value="scissors">Scissors</button>
+    </form>
+</body>
+</html>

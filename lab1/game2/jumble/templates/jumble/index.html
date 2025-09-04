@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Word Jumble Game</title>
+</head>
+<body>
+    <h1>Word Jumble</h1>
+    <p>Unscramble the letters: <strong>{{ jumbled_word }}</strong></p>
+    <p>{{ message }}</p>
+    <form method="post">
+        {% csrf_token %}
+        <input type="text" name="guess">
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
